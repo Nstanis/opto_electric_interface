@@ -1,7 +1,7 @@
 # Description
 This repository contains notebooks that detail the data analysis and figure generation for the manuscript
 "A large-scale optogenetic neurophysiology platform for improving accessibility in NHP behavioral experiments." 
-Contained is a sample dataset that will allow the code to run on a smaller subset of the complete dataset. 
+Contained is a dataset used in this manuscript. 
 
 # System Requirements 
 Python 9.3.6
